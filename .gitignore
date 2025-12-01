@@ -1,0 +1,25 @@
+# 1. 忽略系统和环境配置目录
+.cache/
+.vscode-server/
+.modelarts/
+lost+found/
+.ipynb_checkpoints/
+.lsp_symlink
+__pycache__/
+
+# 2. 忽略大文件目录 (模型和数据)
+pretrained/
+offload/
+kernel_meta/
+enter/
+final_lora_output/
+output_lora_checkpoints/
+# 3. 忽略训练输出 (根据你的需求，如果产出文件很小想保存也可以注释掉这行)
+
+
+# 4. 忽略安装包和虚拟环境
+Miniconda*
+*.tar.gz
+*.zip
+venv/
+.Trash-1000/
