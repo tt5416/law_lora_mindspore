@@ -81,8 +81,7 @@ with gr.Blocks(title="法律大模型") as demo:
     
     chatbot_config = gr.Chatbot(
         height=600, 
-        bubble_full_width=False,
-        show_copy_button=True
+        buttons=["copy"],
     )
 
     gr.ChatInterface(

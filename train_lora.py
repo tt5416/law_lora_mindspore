@@ -324,7 +324,7 @@ def parse_args():
     p.add_argument("--max_seq_length", type=int, default=2048)
     p.add_argument("--per_device_train_batch_size", type=int, default=2)
     p.add_argument("--gradient_accumulation_steps", type=int, default=4)
-    p.add_argument("--num_train_epochs", type=float, default=3.0)
+    p.add_argument("--num_train_epochs", type=int, default=3.0)
     p.add_argument("--learning_rate", type=float, default=2e-4)
     p.add_argument("--logging_steps", type=int, default=10)
     p.add_argument("--save_steps", type=int, default=500)
